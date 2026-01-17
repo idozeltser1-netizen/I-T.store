@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>עידו ותמיר™ store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {margin:0;font-family:Arial,Helvetica,sans-serif;background:#f2f2f2;color:#111}
+    header{background:#0b2a55;color:#fff;padding:12px 24px;display:flex;justify-content:space-between;align-items:center}
+    header h1{font-size:22px;margin:0}
+    .lang-switcher button{margin-inline-start:6px;padding:6px 10px;border:none;background:#fff;color:#0b2a55;cursor:pointer}
+    .categories{background:#fff;border-bottom:1px solid #d0d0d0;padding:10px 24px;display:flex;gap:16px;font-size:14px}
+    .categories a{text-decoration:none;color:#0b2a55;font-weight:bold}
+    main{padding:16px 24px}
+    .products{display:flex;flex-direction:column;gap:16px}
+    .product{background:#fff;border:1px solid #d0d0d0;display:grid;grid-template-columns:280px 1fr;gap:20px;padding:24px;align-items:center}
+    .product img{width:280px;height:auto}
+    h2{margin:0;font-size:22px}
+    .spec{color:#555;margin:6px 0}
+    .desc{color:#333;margin-bottom:10px}
+    .status{color:#c40000;font-weight:bold;margin-bottom:10px}
+    .buy-btn{padding:10px;background:#e0e0e0;color:#777;border:none;cursor:not-allowed}
+    footer{background:#fff;border-top:1px solid #ddd;padding:16px;text-align:center;color:#555;margin-top:40px}
+    @media (max-width: 768px){
+      .product{grid-template-columns:1fr;text-align:center}
+      .product img{margin:0 auto}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 data-he="עידו ותמיר™ store" data-en="Ido & Tamir™ Store" data-ar="متجر عيدو وتمير™" data-ru="Магазин Идо и Тамир™">עידו ותמיר™ store</h1>
+  <div class="lang-switcher">
+    <button onclick="setLang('he')">עברית</button>
+    <button onclick="setLang('en')">English</button>
+    <button onclick="setLang('ar')">العربية</button>
+    <button onclick="setLang('ru')">Русский</button>
+  </div>
+</header>
+
+<nav class="categories">
+  <a href="#" data-he="כל המוצרים" data-en="All Products" data-ar="كل المنتجات" data-ru="Все товары">כל המוצרים</a>
+  <a href="#" data-he="טכנולוגיית ריח" data-en="Scent Technology" data-ar="تقنية الروائح" data-ru="Технология запахов">טכנולוגיית ריח</a>
+  <a href="#" data-he="אזל מהמלאי" data-en="Out of Stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל מהמלאי</a>
+</nav>
+
+<main>
+<div class="products">
+
+<!-- ריחפון אדום -->
+<div class="product">
+  <img src="rihfon-red.png" alt="Rihfon Red">
+  <div>
+    <h2 data-he="הריחפון – אדום" data-en="Rihfon – Red" data-ar="الريحفون – أحمر" data-ru="Рихфон – красный">הריחפון – אדום</h2>
+    <div class="spec" data-he="מכשיר ריח חכם לטלפון (ללא מסך)" data-en="Smart scent device for mobile (no screen)" data-ar="جهاز روائح ذكي للهاتف (بدون شاشة)" data-ru="Умное ароматическое устройство для телефона (без экрана)">מכשיר ריח חכם לטלפון (ללא מסך)</div>
+    <div class="desc" data-he="מכשיר שמאפשר להריח תכנים דיגיטליים שראיתם בטלפון, בלי להגיע פיזית למקום." data-en="Allows you to smell digital content seen on your phone without physically going to the location." data-ar="يتيح لك شم المحتوى الرقمي الذي شاهدته على هاتفك دون الحاجة إلى الذهاب إلى المكان فعليًا." data-ru="Позволяет ощущать запахи цифрового контента, увиденного на телефоне, без физического присутствия.">מכשיר שמאפשר להריח תכנים דיגיטליים שראיתם בטלפון, בלי להגיע פיזית למקום.</div>
+    <div class="status" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</div>
+    <button class="buy-btn" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</button>
+  </div>
+</div>
+
+<!-- ריחפון ירוק -->
+<div class="product">
+  <img src="rihfon-green.png" alt="Rihfon Green">
+  <div>
+    <h2 data-he="הריחפון – ירוק" data-en="Rihfon – Green" data-ar="الريحفون – أخضر" data-ru="Рихфон – зелёный">הריחפון – ירוק</h2>
+    <div class="spec" data-he="מכשיר ריח חכם לטלפון (ללא מסך)" data-en="Smart scent device for mobile (no screen)" data-ar="جهاز روائح ذكي للهاتف (بدون شاشة)" data-ru="Умное ароматическое устройство для телефона (без экрана)">מכשיר ריח חכם לטלפון (ללא מסך)</div>
+    <div class="desc" data-he="מכשיר שמאפשר להריח תכנים דיגיטליים שראיתם בטלפון, בלי להגיע פיזית למקום." data-en="Allows you to smell digital content seen on your phone without physically going to the location." data-ar="يتيح لك شم المحتوى الرقمي الذي شاهدته على هاتفك دون الحاجة إلى الذهاب إلى المكان فعليًا." data-ru="Позволяет ощущать запахи цифрового контента, увиденного на телефоне, без физического присутствия.">מכשיר שמאפשר להריח תכנים דיגיטליים שראיתם בטלפון, בלי להגיע פיזית למקום.</div>
+    <div class="status" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</div>
+    <button class="buy-btn" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</button>
+  </div>
+</div>
+
+<!-- ריחפון צהוב -->
+<div class="product">
+  <img src="rihfon-yellow.png" alt="Rihfon Yellow">
+  <div>
+    <h2 data-he="הריחפון – צהוב" data-en="Rihfon – Yellow" data-ar="الريحفون – أصفر" data-ru="Рихфон – жёлтый">הריחפון – צהוב</h2>
+    <div class="spec" data-he="מכשיר ריח חכם לטלפון (ללא מסך)" data-en="Smart scent device for mobile (no screen)" data-ar="جهاز روائح ذكي للهاتف (بدون شاشة)" data-ru="Умное ароматическое устройство для телефона (без экрана)">מכשיר ריח חכם לטלפון (ללא מסך)</div>
+    <div class="desc" data-he="מכשיר שמאפשר להריח תכנים דיגיטליים שראיתם בטלפון, בלי להגיע פיזית למקום." data-en="Allows you to smell digital content seen on your phone without physically going to the location." data-ar="يتيح لك شم المحتوى الرقمي الذي شاهدته على هاتفك دون الحاجة إلى الذهاب إلى المكان فعليًا." data-ru="Позволяет ощущать запахи цифрового контента, увиденного на телефоне, без физического присутствия.">מכשיר שמאפשר להריח תכנים דיגיטליים שראיתם בטלפון, בלי להגיע פיזית למקום.</div>
+    <div class="status" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</div>
+    <button class="buy-btn" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</button>
+  </div>
+</div>
+
+<!-- תתרניות לבנות -->
+<div class="product">
+  <img src="tetraniot-white.png" alt="Tetraniot White">
+  <div>
+    <h2 data-he="התתרניות – לבן" data-en="Tetraniot – White" data-ar="التيترانيوت – أبيض" data-ru="Тетранийот – белый">התתרניות – לבן</h2>
+    <div class="spec" data-he="אוזניות חכמות לאף" data-en="Smart nose scent device" data-ar="جهاز ذكي لحاسة الشم" data-ru="Умное устройство для носа">אוזניות חכמות לאף</div>
+    <div class="desc" data-he="מאפשרות לתתרנים להריח בצורה נוחה וממוקדת." data-en="Allows people with reduced smell to smell comfortably." data-ar="تتيح لضعاف حاسة الشم الشم بسهولة." data-ru="Позволяет людям с ослабленным обонянием чувствовать запахи.">מאפשרות לתתרנים להריח בצורה נוחה וממוקדת.</div>
+    <div class="status" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</div>
+    <button class="buy-btn" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</button>
+  </div>
+</div>
+
+<!-- תתרניות ירוקות -->
+<div class="product">
+  <img src="tetraniot-green.png" alt="Tetraniot Green">
+  <div>
+    <h2 data-he="התתרניות – ירוק" data-en="Tetraniot – Green" data-ar="التيترانيوت – أخضر" data-ru="Тетранийот – зелёный">התתרניות – ירוק</h2>
+    <div class="spec" data-he="אוזניות חכמות לאף" data-en="Smart nose scent device" data-ar="جهاز ذكي لحاسة الشم" data-ru="Умное устройство для носа">אוזניות חכמות לאף</div>
+    <div class="desc" data-he="מאפשרות לתתרנים להריח בצורה נוחה וממוקדת." data-en="Allows people with reduced smell to smell comfortably." data-ar="تتيح لضعاف حاسة الشم الشم بسهولة." data-ru="Позволяет людям с ослабленным обонянием чувствовать запахи.">מאפשרות לתתרנים להריח בצורה נוחה וממוקדת.</div>
+    <div class="status" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</div>
+    <button class="buy-btn" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</button>
+  </div>
+</div>
+
+<!-- תתרניות צהובות -->
+<div class="product">
+  <img src="tetraniot-yellow.png" alt="Tetraniot Yellow">
+  <div>
+    <h2 data-he="התתרניות – צהוב" data-en="Tetraniot – Yellow" data-ar="التيترانيوت – أصفر" data-ru="Тетранийот – жёлтый">התתרניות – צהוב</h2>
+    <div class="spec" data-he="אוזניות חכמות לאף" data-en="Smart nose scent device" data-ar="جهاز ذكي لحاسة الشم" data-ru="Умное устройство для носа">אוזניות חכמות לאף</div>
+    <div class="desc" data-he="מאפשרות לתתרנים להריח בצורה נוחה וממוקדת." data-en="Allows people with reduced smell to smell comfortably." data-ar="تتيح لضعاف حاسة الشم الشم بسهولة." data-ru="Позволяет людям с ослабленным обонянием чувствовать запахи.">מאפשרות לתתרנים להריח בצורה נוחה וממוקדת.</div>
+    <div class="status" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</div>
+    <button class="buy-btn" data-he="אזל המלאי" data-en="Out of stock" data-ar="غير متوفر" data-ru="Нет в наличии">אזל המלאי</button>
+  </div>
+</div>
+
+</div>
+</main>
+
+<footer data-he="החנות פועלת במצב תצוגה בלבד – אין אפשרות לרכישה." data-en="This store is in display mode only – purchasing is unavailable." data-ar="المتجر يعمل بوضع العرض فقط – لا يمكن الشراء." data-ru="Магазин работает в режиме витрины — покупка недоступна.">
+החנות פועלת במצב תצוגה בלבד – אין אפשרות לרכישה.
+</footer>
+
+<script>
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.documentElement.dir = (lang === 'en' || lang === 'ru') ? 'ltr' : 'rtl';
+  document.querySelectorAll('[data-he]').forEach(el => {
+    const val = el.getAttribute('data-' + lang);
+    if(val) el.textContent = val;
+  });
+}
+setLang('he');
+</script>
+</body>
+</html>
